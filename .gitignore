@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Build output
+dist/
+dist_old/
+
+# Environment files (contain secrets)
+.env.production
+.env.local
+.env.*.local
+
+# Runtime data
+server/data/
+
+# Large binaries / deploy artifacts
+deploy.zip
+*.zip
+
+# Design source files (large, not needed in repo)
+design/
+
+# Temp files
+tmp/
+debug.log
+*.log
+
+# IDE / tool folders
+.claude/
+.codex/
+.qoder/
+
+# OS
+.DS_Store
+Thumbs.db

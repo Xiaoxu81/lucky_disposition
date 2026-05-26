@@ -1,0 +1,10 @@
+version: '3'
+services:
+  lucky-disposition:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: lucky-disposition
+    ports:
+      - "8080:80"
+    restart: unless-stopped
